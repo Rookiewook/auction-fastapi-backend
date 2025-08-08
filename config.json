@@ -1,0 +1,24 @@
+{
+  "envs": [
+    {
+      "name": "POSTGRES_DB",
+      "value": "railway"
+    },
+    {
+      "name": "POSTGRES_USER",
+      "value": "postgres"
+    },
+    {
+      "name": "POSTGRES_PASSWORD",
+      "value": "your_password_here"
+    },
+    {
+      "name": "PGHOST",
+      "value": "your_host_here"
+    },
+    {
+      "name": "PGPORT",
+      "value": "5432"
+    }
+  ]
+}
